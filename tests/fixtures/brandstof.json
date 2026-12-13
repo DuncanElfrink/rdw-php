@@ -1,0 +1,19 @@
+[
+    {
+        "kenteken": "16RSL9",
+        "brandstof_volgnummer": "2",
+        "brandstof_omschrijving": "Elektriciteit",
+        "nominaal_continu_maximumvermogen": "18.00",
+        "klasse_hybride_elektrisch_voertuig": "NOVC-HEV"
+    },
+    {
+        "kenteken": "16RSL9",
+        "brandstof_volgnummer": "1",
+        "brandstof_omschrijving": "Benzine",
+        "brandstofverbruik_gecombineerd": "4.00",
+        "co2_uitstoot_gecombineerd": "93",
+        "nettomaximumvermogen": "73.00",
+        "uitlaatemissieniveau": "EURO 5 F",
+        "klasse_hybride_elektrisch_voertuig": "NOVC-HEV"
+    }
+]
